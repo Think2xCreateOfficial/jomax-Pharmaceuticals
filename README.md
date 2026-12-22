@@ -1,6 +1,6 @@
 # JOMAK Pharmaceuticals — Corporate B2B Wholesale Website
 
-Corporate landing page and product portfolio catalogue for **JOMAK Pharmaceuticals** (Pharmaceutical Products Wholesaler — Coimbatore, Tamil Nadu, India), built with Next.js App Router and static export.
+Corporate landing page and product portfolio catalogue for **JOMAK Pharmaceuticals** (Coimbatore, Tamil Nadu, India), built with Next.js App Router and static export.
 
 ## Technology Stack & Runtime Requirements
 
@@ -84,7 +84,7 @@ npx serve out
 - **Update or add pharmaceutical products:** Update `PRODUCTS` in `src/data/products.ts` (validated by `validateProductsIntegrity`) and place WebP packshots and cutouts under `public/images/products/`.
 - **Update company logo:** Replace `public/images/brand/jomak-logo-header.webp` and `public/images/brand/jomak-logo-footer.webp` (plus `src/app/icon.png` / `public/icons/`).
 - **Replace hero photography:** Replace `public/images/hero/pharma-consultation-hero.webp` and update dimensions in `src/components/sections/home/HeroSection.tsx`.
-- **Enable search engine indexing for production launch:** Set `NEXT_PUBLIC_ALLOW_INDEXING=true` in the deployment environment and confirm the canonical domain in `src/config/site.config.ts`.
+- **Search engine indexing & canonical domain:** Configured for `https://jomakpharmaceuticals.com/` (canonical URL, Open Graph URL, `robots.txt`, and `sitemap.xml`). To restrict indexing on staging/preview builds, set `NEXT_PUBLIC_ALLOW_INDEXING=false` (or `NEXT_PUBLIC_NOINDEX=true`).
 
 ## Cloudflare Static Deployment (Free-Tier Friendly)
 
@@ -99,4 +99,4 @@ npx serve out
 
 - Forms prepare client-side `mailto:` / clipboard / optional WhatsApp enquiries; there is no server-side submission database.
 - Supporting lifestyle, warehouse, and category photographs are illustrative commercial visuals and do not depict actual JOMAK Pharmaceuticals premises or employees.
-- Preview builds default to `noindex, nofollow` until `NEXT_PUBLIC_ALLOW_INDEXING=true` is configured following business and regulatory review.
+- Production SEO targets `https://jomakpharmaceuticals.com/` by default; set `NEXT_PUBLIC_ALLOW_INDEXING=false` for non-production preview deployments.

@@ -3,7 +3,6 @@ import { BUSINESS_TYPE_OPTIONS, ENQUIRY_TYPE_OPTIONS } from '@/types/enquiry.typ
 export const siteConfig = {
   companyName: 'JOMAK PHARMACEUTICALS',
   displayName: 'JOMAK Pharmaceuticals',
-  businessCategory: 'Pharmaceutical Products Wholesaler',
   tagline: 'Excellence in Healthcare',
   locationShort: 'Coimbatore, Tamil Nadu',
   contact: {

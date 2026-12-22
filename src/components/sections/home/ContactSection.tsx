@@ -36,7 +36,7 @@ export function ContactSection() {
                 {siteConfig.companyName}
               </h3>
               <p className="text-[13.5px] text-[#44545C] mt-0.5">
-                {siteConfig.businessCategory} • {siteConfig.tagline}
+                {siteConfig.tagline} • {siteConfig.locationShort}
               </p>
             </div>
 

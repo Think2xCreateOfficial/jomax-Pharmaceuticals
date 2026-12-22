@@ -14,8 +14,8 @@ export function TopBar() {
           <span className="text-[#DFE9E5]" aria-hidden="true">
             |
           </span>
-          <span className="font-medium text-[#101C38]">
-            {siteConfig.businessCategory}
+          <span className="font-medium text-[#006B50]">
+            {siteConfig.tagline}
           </span>
         </div>
 

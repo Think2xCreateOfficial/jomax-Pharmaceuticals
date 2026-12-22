@@ -27,14 +27,14 @@ export const viewport: Viewport = {
 
 const organizationJsonLd = {
   '@context': 'https://schema.org',
-  '@type': 'WholesaleStore',
+  '@type': 'Organization',
   name: siteConfig.displayName,
   description:
-    'Pharmaceutical Products Wholesaler in Coimbatore, Tamil Nadu, India.',
+    'JOMAK Pharmaceuticals — Pharmaceutical product portfolio and B2B enquiries in Coimbatore, Tamil Nadu, India.',
   slogan: siteConfig.tagline,
   telephone: siteConfig.contact.phoneDisplay,
   email: siteConfig.contact.email,
-  url: siteConfig.contact.websiteUrl,
+  url: `${siteConfig.contact.websiteUrl}/`,
   logo: `${siteConfig.contact.websiteUrl}/images/brand/jomak-logo-header.webp`,
   address: {
     '@type': 'PostalAddress',

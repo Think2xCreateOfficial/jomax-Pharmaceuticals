@@ -4,9 +4,11 @@ import { siteConfig } from '@/config/site.config';
 export const dynamic = 'force-static';
 
 export default function robots(): MetadataRoute.Robots {
-  const allowIndexing = process.env.NEXT_PUBLIC_ALLOW_INDEXING === 'true';
+  const disableIndexing =
+    process.env.NEXT_PUBLIC_ALLOW_INDEXING === 'false' ||
+    process.env.NEXT_PUBLIC_NOINDEX === 'true';
 
-  if (!allowIndexing) {
+  if (disableIndexing) {
     return {
       rules: {
         userAgent: '*',

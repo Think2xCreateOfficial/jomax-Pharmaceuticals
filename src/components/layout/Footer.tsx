@@ -29,9 +29,9 @@ export function Footer() {
             </a>
 
             <p className="text-[13.5px] leading-relaxed text-[#E8F5EF]/90">
-              {siteConfig.displayName} is a pharmaceutical products wholesaler
-              based in Coimbatore, Tamil Nadu, providing corporate product
-              portfolio information and professional business communication.
+              {siteConfig.displayName}, based in Coimbatore, Tamil Nadu,
+              provides corporate product portfolio information and professional
+              business communication.
             </p>
           </div>
 

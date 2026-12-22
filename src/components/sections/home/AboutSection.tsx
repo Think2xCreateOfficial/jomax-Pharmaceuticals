@@ -41,7 +41,7 @@ export function AboutSection() {
                   <span>{siteConfig.displayName}</span>
                 </div>
                 <span className="text-[12px] text-[#E8F5EF]">
-                  {siteConfig.businessCategory} • {siteConfig.locationShort}
+                  {siteConfig.tagline} • {siteConfig.locationShort}
                 </span>
               </div>
             </div>
@@ -50,7 +50,7 @@ export function AboutSection() {
           {/* Right Company Introduction */}
           <div className="lg:col-span-6 space-y-4">
             <p className="text-[12.5px] font-bold uppercase tracking-[0.08em] text-[#006B50]">
-              JOMAK Pharmaceuticals — Pharmaceutical Products Wholesaler
+              About {siteConfig.displayName}
             </p>
 
             <h2
@@ -61,10 +61,9 @@ export function AboutSection() {
             </h2>
 
             <p className="text-[15px] leading-relaxed text-[#44545C]">
-              JOMAK Pharmaceuticals is a pharmaceutical products wholesaler based
-              in Coimbatore, Tamil Nadu. Our product portfolio includes
-              gastrointestinal formulations, nutritional products and pain
-              management formulations.
+              JOMAK Pharmaceuticals is based in Coimbatore, Tamil Nadu. Our
+              product portfolio includes gastrointestinal formulations,
+              nutritional products and pain management formulations.
             </p>
 
             <p className="text-[15px] leading-relaxed text-[#44545C]">

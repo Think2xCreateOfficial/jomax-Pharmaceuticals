@@ -7,9 +7,9 @@ export interface FAQItem {
 export const FAQ_ITEMS: FAQItem[] = [
   {
     id: 'faq-1',
-    question: 'What type of business is JOMAK Pharmaceuticals?',
+    question: 'What is JOMAK Pharmaceuticals?',
     answer:
-      'JOMAK Pharmaceuticals is a pharmaceutical products wholesaler based in Coimbatore, Tamil Nadu.',
+      'JOMAK Pharmaceuticals is a B2B pharmaceutical business based in Coimbatore, Tamil Nadu.',
   },
   {
     id: 'faq-2',

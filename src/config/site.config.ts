@@ -7,7 +7,7 @@ export const siteConfig = {
   locationShort: 'Coimbatore, Tamil Nadu',
   contact: {
     person: 'V. Manigandan, B.Pharm.',
-    designation: 'Sales Manager',
+    designation: 'Managing director',
     phoneDisplay: '+91 84890 82417',
     phoneHref: 'tel:+918489082417',
     whatsappDigits: '918489082417',

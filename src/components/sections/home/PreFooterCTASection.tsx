@@ -3,7 +3,7 @@ import { siteConfig } from '@/config/site.config';
 
 export function PreFooterCTASection() {
   const defaultWhatsAppHref = `https://wa.me/${siteConfig.contact.whatsappDigits}?text=${encodeURIComponent(
-    `Hello ${siteConfig.displayName}, I would like to connect regarding pharmaceutical wholesale business enquiries.`,
+    `Hello ${siteConfig.displayName}, I would like to connect regarding pharmaceutical business enquiries.`,
   )}`;
 
   return (
@@ -21,7 +21,7 @@ export function PreFooterCTASection() {
               id="prefooter-cta-heading"
               className="text-[24px] sm:text-[28px] lg:text-[32px] font-bold leading-tight text-white"
             >
-              Ready to Connect With Our Wholesale Sales Team?
+              Ready to Connect With Our Sales Team?
             </h2>
             <p className="text-[14.5px] sm:text-[15px] leading-relaxed text-[#E8F5EF]/90">
               Reach out to {siteConfig.contact.person} ({siteConfig.contact.designation})

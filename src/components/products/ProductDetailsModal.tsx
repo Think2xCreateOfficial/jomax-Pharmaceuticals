@@ -1,7 +1,15 @@
 'use client';
 
 import React, { useEffect, useRef } from 'react';
-import { X, ArrowRight, Info, Tag, Layers, Package } from 'lucide-react';
+import {
+  X,
+  ArrowRight,
+  Info,
+  Tag,
+  Layers,
+  Package,
+  BadgeIndianRupee,
+} from 'lucide-react';
 import { siteConfig } from '@/config/site.config';
 import { useLandingInteraction } from '@/components/providers/LandingInteractionProvider';
 import { SafeImage } from '@/components/ui/SafeImage';
@@ -137,8 +145,8 @@ export function ProductDetailsModal() {
                 </p>
               </div>
 
-              <dl className="grid grid-cols-1 gap-3 pt-2 border-t border-[#DFE9E5]">
-                <div className="flex items-start gap-2.5">
+              <dl className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2 border-t border-[#DFE9E5]">
+                <div className="sm:col-span-2 flex items-start gap-2.5">
                   <Layers
                     className="w-4 h-4 text-[#006B50] mt-0.5 shrink-0"
                     aria-hidden="true"
@@ -153,14 +161,14 @@ export function ProductDetailsModal() {
                   </div>
                 </div>
 
-                <div className="flex items-start gap-2.5">
+                <div className="sm:col-span-2 flex items-start gap-2.5">
                   <Tag
                     className="w-4 h-4 text-[#006B50] mt-0.5 shrink-0"
                     aria-hidden="true"
                   />
                   <div>
                     <dt className="text-[11.5px] font-semibold uppercase tracking-wide text-[#44545C]">
-                      Dosage Form & Category
+                      Dosage Form &amp; Category
                     </dt>
                     <dd className="text-[14px] font-medium text-[#101C38] mt-0.5">
                       {activeProduct.dosageForm} • {activeProduct.categoryName}
@@ -168,22 +176,35 @@ export function ProductDetailsModal() {
                   </div>
                 </div>
 
-                {activeProduct.packSize && (
-                  <div className="flex items-start gap-2.5">
-                    <Package
-                      className="w-4 h-4 text-[#006B50] mt-0.5 shrink-0"
-                      aria-hidden="true"
-                    />
-                    <div>
-                      <dt className="text-[11.5px] font-semibold uppercase tracking-wide text-[#44545C]">
-                        Pack Size Reference
-                      </dt>
-                      <dd className="text-[14px] font-medium text-[#101C38] mt-0.5">
-                        {activeProduct.packSize}
-                      </dd>
-                    </div>
+                <div className="flex items-start gap-2.5">
+                  <Package
+                    className="w-4 h-4 text-[#006B50] mt-0.5 shrink-0"
+                    aria-hidden="true"
+                  />
+                  <div>
+                    <dt className="text-[11.5px] font-semibold uppercase tracking-wide text-[#44545C]">
+                      Pack Size
+                    </dt>
+                    <dd className="text-[14px] font-medium text-[#101C38] mt-0.5">
+                      {activeProduct.packSize}
+                    </dd>
                   </div>
-                )}
+                </div>
+
+                <div className="flex items-start gap-2.5">
+                  <BadgeIndianRupee
+                    className="w-4 h-4 text-[#006B50] mt-0.5 shrink-0"
+                    aria-hidden="true"
+                  />
+                  <div>
+                    <dt className="text-[11.5px] font-semibold uppercase tracking-wide text-[#44545C]">
+                      MRP
+                    </dt>
+                    <dd className="text-[14.5px] font-bold text-[#006B50] mt-0.5">
+                      {activeProduct.mrp}
+                    </dd>
+                  </div>
+                </div>
               </dl>
 
               <div className="rounded-[8px] bg-[#F0F7FA] border border-[#DFE9E5] p-3.5 flex items-start gap-2.5">
@@ -202,7 +223,7 @@ export function ProductDetailsModal() {
                   onClick={() => enquireAboutProduct(activeProduct)}
                   className="inline-flex items-center gap-2 bg-[#006B50] hover:bg-[#004B3B] text-white text-[13.5px] font-semibold px-5 py-2.5 rounded-[8px] transition-colors cursor-pointer"
                 >
-                  <span>Request Information</span>
+                  <span>Request Professional Information</span>
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </button>
 

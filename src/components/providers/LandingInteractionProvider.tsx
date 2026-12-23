@@ -115,7 +115,7 @@ export function LandingInteractionProvider({
     setActiveProduct(null);
     setPreselectedEnquiryType('Product Portfolio Information');
     setPreselectedMessageNote(
-      `Requesting wholesale product portfolio information for ${product.name} (${product.composition}).`,
+      `Requesting product portfolio information for ${product.name} (${product.composition}).`,
     );
     // Wait two frames so modal body-scroll lock restores cleanly before scrolling
     window.requestAnimationFrame(() => {

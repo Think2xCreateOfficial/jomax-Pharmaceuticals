@@ -27,8 +27,8 @@ export function FAQSection() {
               Frequently Asked Questions
             </h2>
             <p className="mt-2 text-[14.5px] sm:text-[15px] text-[#44545C]">
-              Key information about JOMAK Pharmaceuticals and our wholesale
-              product catalogue.
+              Key information about JOMAK Pharmaceuticals and our
+              product portfolio.
             </p>
           </div>
 

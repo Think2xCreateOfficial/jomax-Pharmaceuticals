@@ -14,12 +14,14 @@ export const PRODUCTS: Product[] = [
     dosageForm: 'Capsule',
     categoryId: 'gastrointestinal',
     categoryName: 'Gastrointestinal',
+    packSize: '10 × 10 capsules',
+    mrp: '₹110 / Strip',
     rxRequired: true,
     imageSrc: '/images/products/panomak-dsr.webp',
     cutoutSrc: '/images/products/panomak-dsr-cutout.webp',
-    imageAlt: 'PANOMAK DSR capsule packaging visual',
+    imageAlt: 'PANOMAK DSR front panel carton packaging',
     summaryNote:
-      'Gastrointestinal capsule formulation containing Pantoprazole 40 mg and Domperidone IP SR 30 mg.',
+      'Gastrointestinal capsule formulation containing Pantoprazole 40 mg and Domperidone IP SR 30 mg in 10 × 10 capsules presentation.',
   },
   {
     id: 'panomak-40',
@@ -29,10 +31,11 @@ export const PRODUCTS: Product[] = [
     categoryId: 'gastrointestinal',
     categoryName: 'Gastrointestinal',
     packSize: '10 × 10 tablets',
+    mrp: '₹75 / Strip',
     rxRequired: true,
     imageSrc: '/images/products/panomak-40.webp',
     cutoutSrc: '/images/products/panomak-40-cutout.webp',
-    imageAlt: 'PANOMAK 40 gastro-resistant tablet carton and blister pack',
+    imageAlt: 'PANOMAK 40 front panel carton packaging',
     summaryNote:
       'Gastro-resistant tablet formulation containing Pantoprazole 40 mg in 10 × 10 tablets presentation.',
   },
@@ -45,10 +48,11 @@ export const PRODUCTS: Product[] = [
     categoryId: 'nutritional',
     categoryName: 'Nutritional',
     packSize: '10 × 10 tablets',
+    mrp: '₹135 / Strip',
     rxRequired: false,
     imageSrc: '/images/products/joyful-forte.webp',
     cutoutSrc: '/images/products/joyful-forte-cutout.webp',
-    imageAlt: 'Joyful Forte film-coated tablet carton and blister pack',
+    imageAlt: 'Joyful Forte front panel carton packaging',
     summaryNote:
       'Nutritional film-coated tablet formulation combining Methylcobalamin with antioxidants, multivitamins and minerals in 10 × 10 tablets.',
   },
@@ -60,10 +64,11 @@ export const PRODUCTS: Product[] = [
     categoryId: 'pain-management',
     categoryName: 'Pain Management',
     packSize: '10 × 10 tablets',
+    mrp: '₹55 / Strip',
     rxRequired: true,
     imageSrc: '/images/products/acemak-p.webp',
     cutoutSrc: '/images/products/acemak-p-cutout.webp',
-    imageAlt: 'Acemak P tablet carton with Rx marking and blister pack',
+    imageAlt: 'Acemak P front panel carton packaging with Rx marking',
     summaryNote:
       'Pain management tablet formulation containing Aceclofenac 100 mg and Paracetamol 325 mg in 10 × 10 tablets.',
   },
@@ -83,8 +88,13 @@ export function validateProductsIntegrity(items: Product[]): void {
       );
     }
 
-    if (!item.name.trim() || !item.composition.trim()) {
-      throw new Error(`Missing required text fields on product "${item.id}"`);
+    if (
+      !item.name.trim() ||
+      !item.composition.trim() ||
+      !item.packSize.trim() ||
+      !item.mrp.trim()
+    ) {
+      throw new Error(`Missing required fields on product "${item.id}"`);
     }
 
     if (

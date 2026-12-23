@@ -10,7 +10,7 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     productNames: ['PANOMAK DSR', 'PANOMAK 40'],
     imageSrc: '/images/categories/gastrointestinal.webp',
     imageAlt:
-      'Neutral pharmaceutical cartons and tablet blister packs on a light mint surface',
+      'Clinical 3D illustration of human gastrointestinal anatomy on a soft mint backdrop',
     bgClass: 'bg-[#E8F5EF]',
     overlayClass:
       'bg-gradient-to-t from-[#E8F5EF]/80 via-[#E8F5EF]/30 to-[#E8F5EF]/20',

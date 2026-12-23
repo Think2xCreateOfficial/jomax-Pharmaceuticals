@@ -1,16 +1,16 @@
 'use client';
 
-import Image from 'next/image';
 import { ArrowRight } from 'lucide-react';
-import { WHOLESALE_AUDIENCES } from '@/data/wholesale';
+import { BUSINESS_AUDIENCES } from '@/data/businessSolutions';
 import { useLandingInteraction } from '@/components/providers/LandingInteractionProvider';
+import { SafeImage } from '@/components/ui/SafeImage';
 
-export function WholesaleSolutions() {
+export function BusinessSolutions() {
   const { preselectBusinessTypeAndScroll } = useLandingInteraction();
 
   return (
     <section
-      id="wholesale-solutions"
+      id="business-solutions"
       aria-labelledby="solutions-heading"
       className="anchor-section section-py bg-white"
     >
@@ -29,16 +29,17 @@ export function WholesaleSolutions() {
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 lg:gap-6">
-          {WHOLESALE_AUDIENCES.map((audience) => (
+          {BUSINESS_AUDIENCES.map((audience) => (
             <article
               key={audience.id}
-              className="group bg-[#F5F7F8] border border-[#DFE9E5] hover:border-[#83BFAE] rounded-[10px] overflow-hidden flex flex-col justify-between transition-colors"
+              className="group min-w-0 bg-[#F5F7F8] border border-[#DFE9E5] hover:border-[#83BFAE] rounded-[10px] overflow-hidden flex flex-col justify-between transition-colors"
             >
               <div>
                 <div className="relative aspect-[3/2] w-full overflow-hidden bg-white">
-                  <Image
+                  <SafeImage
                     src={audience.imageSrc}
                     alt={audience.imageAlt}
+                    fallbackLabel={audience.title}
                     width={800}
                     height={533}
                     loading="lazy"

@@ -57,12 +57,11 @@ export function ProductCard({ product, onViewDetails }: ProductCardProps) {
           {product.composition}
         </p>
 
-        {product.packSize && (
-          <p className="mt-2 text-[12px] font-medium text-[#101C38]">
-            Pack Size:{' '}
-            <span className="text-[#44545C]">{product.packSize}</span>
-          </p>
-        )}
+        {/* Pack Size */}
+        <p className="mt-2 text-[12px] font-medium text-[#101C38]">
+          Pack Size:{' '}
+          <span className="text-[#44545C]">{product.packSize}</span>
+        </p>
       </div>
 
       <div className="mt-4 pt-3 border-t border-[#DFE9E5]">

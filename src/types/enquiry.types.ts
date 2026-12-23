@@ -34,7 +34,7 @@ export interface BusinessEnquiryPayload {
   message: string;
 }
 
-export interface WholesaleAudience {
+export interface BusinessAudience {
   id: string;
   title: string;
   description: string;

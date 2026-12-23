@@ -10,8 +10,8 @@ export const PRIMARY_NAVIGATION: NavItem[] = [
   { label: 'Products', href: '#products', sectionId: 'products' },
   {
     label: 'Business Solutions',
-    href: '#wholesale-solutions',
-    sectionId: 'wholesale-solutions',
+    href: '#business-solutions',
+    sectionId: 'business-solutions',
   },
   { label: 'Contact Us', href: '#business-enquiry', sectionId: 'business-enquiry' },
 ];

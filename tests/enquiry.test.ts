@@ -33,6 +33,14 @@ test('catalogue contains exact 4 verified products across 3 categories and 6 FAQ
     PRODUCTS.map((p) => p.name),
     ['PANOMAK DSR', 'PANOMAK 40', 'Joyful Forte', 'Acemak P'],
   );
+  assert.deepEqual(
+    PRODUCTS.map((p) => p.mrp),
+    ['₹110 / Strip', '₹75 / Strip', '₹135 / Strip', '₹55 / Strip'],
+  );
+  assert.deepEqual(
+    PRODUCTS.map((p) => p.packSize),
+    ['10 × 10 capsules', '10 × 10 tablets', '10 × 10 tablets', '10 × 10 tablets'],
+  );
 });
 
 test('validateProductsIntegrity detects duplicate product IDs', () => {
@@ -92,7 +100,7 @@ test('detailedEnquirySchema rejects invalid fields and formats valid enquiry cle
     businessType: 'Distributor',
     businessLocation: 'Coimbatore',
     enquiryType: 'Distribution Discussion',
-    message: 'Requesting product portfolio and wholesale contact details.',
+    message: 'Requesting product portfolio and sales contact details.',
   });
   assert.equal(valid.success, true);
   if (!valid.success) return;

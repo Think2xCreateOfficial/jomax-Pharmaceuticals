@@ -24,7 +24,8 @@ export interface Product {
   dosageForm: string;
   categoryId: Exclude<ProductCategoryId, 'all'>;
   categoryName: string;
-  packSize?: string;
+  packSize: string;
+  mrp: string;
   rxRequired?: boolean;
   imageSrc: string;
   cutoutSrc: string;

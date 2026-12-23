@@ -11,7 +11,7 @@ export function buildQuickEnquiryMessage(payload: QuickEnquiryPayload): string {
 
   return [
     `Hello ${siteConfig.displayName},`,
-    'I would like to enquire about your pharmaceutical wholesale business.',
+    'I would like to enquire about your pharmaceutical business.',
     `Name: ${fullName}`,
     `Phone: ${phone}`,
     `Business Type: ${payload.businessType}`,

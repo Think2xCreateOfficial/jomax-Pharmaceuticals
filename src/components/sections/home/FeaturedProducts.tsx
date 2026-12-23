@@ -64,10 +64,10 @@ export function FeaturedProducts() {
                       src={panomak40.cutoutSrc}
                       alt={panomak40.imageAlt}
                       fallbackLabel={panomak40.name}
-                      width={691}
-                      height={304}
+                      width={1036}
+                      height={503}
                       loading="lazy"
-                      className="w-full h-auto object-contain drop-shadow-[0_14px_22px_rgba(16,28,56,0.14)] group-hover:scale-[1.03] transition-transform duration-200"
+                      className="w-full h-auto object-contain group-hover:scale-[1.03] transition-transform duration-200"
                     />
                   </button>
                 )}
@@ -83,8 +83,8 @@ export function FeaturedProducts() {
                       src={panomakDsr.cutoutSrc}
                       alt={panomakDsr.imageAlt}
                       fallbackLabel={panomakDsr.name}
-                      width={471}
-                      height={205}
+                      width={1036}
+                      height={624}
                       loading="lazy"
                       className="w-full h-auto object-contain drop-shadow-[0_12px_20px_rgba(16,28,56,0.16)] group-hover:scale-[1.04] transition-transform duration-200"
                     />
@@ -134,10 +134,10 @@ export function FeaturedProducts() {
                     src={joyfulForte.cutoutSrc}
                     alt={joyfulForte.imageAlt}
                     fallbackLabel={joyfulForte.name}
-                    width={515}
-                    height={281}
+                    width={1036}
+                    height={641}
                     loading="lazy"
-                    className="w-full h-auto object-contain drop-shadow-[0_12px_18px_rgba(16,28,56,0.14)]"
+                    className="w-full h-auto object-contain"
                   />
                 </div>
               </div>
@@ -165,15 +165,15 @@ export function FeaturedProducts() {
                   </button>
                 </div>
 
-                <div className="w-full max-w-[195px] sm:w-[165px] shrink-0 self-end sm:self-center">
+                <div className="w-full max-w-[165px] sm:w-[145px] shrink-0 self-end sm:self-center">
                   <SafeImage
                     src={acemakP.cutoutSrc}
                     alt={acemakP.imageAlt}
                     fallbackLabel={acemakP.name}
-                    width={543}
-                    height={307}
+                    width={1036}
+                    height={1030}
                     loading="lazy"
-                    className="w-full h-auto object-contain drop-shadow-[0_12px_18px_rgba(16,28,56,0.14)]"
+                    className="w-full h-auto object-contain"
                   />
                 </div>
               </div>
@@ -185,7 +185,7 @@ export function FeaturedProducts() {
             <SafeImage
               src="/images/banners/business-enquiry.webp"
               alt="Pharmaceutical sales representative discussing product information with a pharmacy business representative"
-              fallbackLabel="Wholesale Business Support"
+              fallbackLabel="B2B Business Support"
               width={1000}
               height={562}
               loading="lazy"
@@ -200,7 +200,7 @@ export function FeaturedProducts() {
 
             <div className="relative z-10 p-6">
               <span className="inline-block bg-[#101C38]/90 text-white text-[11px] font-semibold uppercase tracking-wide px-2.5 py-1 rounded-[6px]">
-                Wholesale Support
+                Business Support
               </span>
             </div>
 
@@ -209,7 +209,7 @@ export function FeaturedProducts() {
                 Connect With Our Sales Team
               </h2>
               <p className="mt-1.5 text-[14px] text-[#E8F5EF] leading-relaxed">
-                For pharmaceutical wholesale and professional business
+                For pharmaceutical distribution and professional business
                 enquiries.
               </p>
 

@@ -1,4 +1,4 @@
-# JOMAK Pharmaceuticals — Corporate B2B Wholesale Website
+# JOMAK Pharmaceuticals — Corporate B2B Website
 
 Corporate landing page and product portfolio catalogue for **JOMAK Pharmaceuticals** (Coimbatore, Tamil Nadu, India), built with Next.js App Router and static export.
 
@@ -22,8 +22,8 @@ Corporate landing page and product portfolio catalogue for **JOMAK Pharmaceutica
 │   │   ├── hero/           # Hero logistics professional cutout (WebP)
 │   │   ├── products/       # Authentic product packshots + transparent banner cutouts (WebP)
 │   │   ├── categories/     # Therapeutic category visuals (WebP)
-│   │   ├── about/          # Wholesale storage visual (WebP)
-│   │   ├── wholesale/      # B2B audience visuals (WebP)
+│   │   ├── about/          # Pharmaceutical operations visual (WebP)
+│   │   ├── solutions/      # B2B audience visuals (WebP)
 │   │   └── banners/        # Sales enquiry banner visual (WebP)
 │   ├── icons/              # Favicon PNG assets
 │   └── og-image.webp       # Open Graph preview image (1200x630)
@@ -34,10 +34,10 @@ Corporate landing page and product portfolio catalogue for **JOMAK Pharmaceutica
 │   │   ├── layout/         # Header, TopBar, MobileMenu, Footer, FooterProductLinks
 │   │   ├── products/       # ProductCard, ProductDetailsModal
 │   │   ├── providers/      # LandingInteractionProvider
-│   │   ├── sections/home/  # Landing page sections (12-section architecture)
+│   │   ├── sections/home/  # Landing page sections (including BusinessSolutions & PreFooterCTASection)
 │   │   └── ui/             # SafeImage fallback wrapper, SectionErrorBoundary
 │   ├── config/             # site.config.ts, seo.config.ts
-│   ├── data/               # products.ts, categories.ts, navigation.ts, wholesale.ts, faq.ts
+│   ├── data/               # products.ts, categories.ts, navigation.ts, businessSolutions.ts, faq.ts
 │   ├── lib/                # enquiry.ts, whatsapp.ts, logger.ts
 │   ├── schemas/            # enquiry.schema.ts
 │   └── types/              # product.types.ts, enquiry.types.ts

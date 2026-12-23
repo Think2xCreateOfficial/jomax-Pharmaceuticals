@@ -7,7 +7,7 @@ import { ProductCategories } from '@/components/sections/home/ProductCategories'
 import { ProductPortfolio } from '@/components/sections/home/ProductPortfolio';
 import { FeaturedProducts } from '@/components/sections/home/FeaturedProducts';
 import { AboutSection } from '@/components/sections/home/AboutSection';
-import { WholesaleSolutions } from '@/components/sections/home/WholesaleSolutions';
+import { BusinessSolutions } from '@/components/sections/home/BusinessSolutions';
 import { BusinessValues } from '@/components/sections/home/BusinessValues';
 import { FAQSection } from '@/components/sections/home/FAQSection';
 import { ContactSection } from '@/components/sections/home/ContactSection';
@@ -44,8 +44,8 @@ export default function HomePage() {
         {/* Section 07: About JOMAK Pharmaceuticals */}
         <AboutSection />
 
-        {/* Section 08: Wholesale Business Solutions */}
-        <WholesaleSolutions />
+        {/* Section 08: Business Solutions */}
+        <BusinessSolutions />
 
         {/* Section 09: Professional Business Values */}
         <BusinessValues />

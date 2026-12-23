@@ -17,13 +17,13 @@ export function AboutSection() {
     >
       <div className="container-jomak">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-          {/* Left Commercial Wholesale Environment Photograph */}
+          {/* Left Commercial Pharmaceutical Operations Photograph */}
           <div className="lg:col-span-6 relative">
             <div className="relative rounded-[12px] overflow-hidden border border-[#DFE9E5] bg-white shadow-sm">
               <div className="relative aspect-[16/10] w-full overflow-hidden">
                 <Image
-                  src="/images/about/pharmaceutical-wholesale.webp"
-                  alt="Organized pharmaceutical wholesale storage environment with inventory specialist"
+                  src="/images/about/pharmaceutical-operations.webp"
+                  alt="Organized pharmaceutical storage environment with inventory specialist"
                   width={1200}
                   height={675}
                   loading="lazy"

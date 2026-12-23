@@ -251,7 +251,7 @@ export function QuickEnquiryForm() {
               {coolingDown
                 ? 'Opening...'
                 : isWhatsAppEnabled()
-                  ? 'WhatsApp Enquiry'
+                  ? 'Enquiry'
                   : 'Send Enquiry'}
             </span>
           </button>

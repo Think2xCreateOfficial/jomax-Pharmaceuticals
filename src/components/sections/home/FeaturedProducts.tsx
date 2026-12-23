@@ -184,7 +184,7 @@ export function FeaturedProducts() {
           <div className="lg:col-span-4 relative overflow-hidden rounded-[12px] border border-[#DFE9E5] min-h-[380px] sm:min-h-[420px] flex flex-col justify-between bg-[#004B3B]">
             <SafeImage
               src="/images/banners/business-enquiry.webp"
-              alt="Pharmaceutical sales representative discussing product information with a pharmacy business representative"
+              alt="Pharmaceutical representative discussing product information with a pharmacy business representative"
               fallbackLabel="B2B Business Support"
               width={1000}
               height={562}
@@ -206,7 +206,7 @@ export function FeaturedProducts() {
 
             <div className="relative z-10 p-6 pt-16">
               <h2 className="text-[22px] sm:text-[24px] font-bold text-white leading-snug">
-                Connect With Our Sales Team
+                Connect With Our Team
               </h2>
               <p className="mt-1.5 text-[14px] text-[#E8F5EF] leading-relaxed">
                 For pharmaceutical distribution and professional business

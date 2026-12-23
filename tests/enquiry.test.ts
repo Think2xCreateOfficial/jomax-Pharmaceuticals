@@ -1,3 +1,4 @@
+// @ts-ignore Node type definitions are not configured in this project.
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
@@ -100,7 +101,7 @@ test('detailedEnquirySchema rejects invalid fields and formats valid enquiry cle
     businessType: 'Distributor',
     businessLocation: 'Coimbatore',
     enquiryType: 'Distribution Discussion',
-    message: 'Requesting product portfolio and sales contact details.',
+    message: 'Requesting product portfolio and contact details.',
   });
   assert.equal(valid.success, true);
   if (!valid.success) return;

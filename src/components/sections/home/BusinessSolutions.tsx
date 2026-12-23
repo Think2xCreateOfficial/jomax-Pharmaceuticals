@@ -23,7 +23,7 @@ export function BusinessSolutions() {
             Connecting With Healthcare Businesses
           </h2>
           <p className="mt-2 text-[14.5px] sm:text-[15px] text-[#44545C]">
-            Discover the JOMAK product portfolio and connect with our sales team
+            Discover the JOMAK product portfolio and connect with our team
             for your business-related requirements.
           </p>
         </div>

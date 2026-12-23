@@ -5,7 +5,7 @@ import { siteConfig } from '@/config/site.config';
 const HIGHLIGHTS = [
   'Pharmaceutical product portfolio',
   'Professional business communication',
-  'Coimbatore-based sales contact',
+  'Coimbatore-based contact',
 ];
 
 export function AboutSection() {

@@ -13,7 +13,7 @@ export function MobileMenu() {
       <div className="flex items-center gap-2">
         <a
           href={siteConfig.contact.phoneHref}
-          aria-label={`Call sales team at ${siteConfig.contact.phoneDisplay}`}
+          aria-label={`Call team at ${siteConfig.contact.phoneDisplay}`}
           className="w-10 h-10 inline-flex items-center justify-center rounded-[8px] border border-[#DFE9E5] text-[#006B50] hover:bg-[#E8F5EF] transition-colors"
         >
           <Phone className="w-4.5 h-4.5" aria-hidden="true" />

@@ -15,7 +15,7 @@ export const BUSINESS_AUDIENCES: BusinessAudience[] = [
     id: 'retailers',
     title: 'Pharmaceutical Retailers',
     description:
-      'Connect with our sales team regarding relevant product enquiries.',
+      'Connect with our team regarding relevant product enquiries.',
     businessType: 'Pharmaceutical Retailer',
     imageSrc: '/images/solutions/retailer.webp',
     imageAlt:

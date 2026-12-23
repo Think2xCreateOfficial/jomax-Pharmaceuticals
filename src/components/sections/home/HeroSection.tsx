@@ -86,7 +86,7 @@ export function HeroSection() {
                 href="#business-enquiry"
                 className="inline-flex items-center justify-center gap-2 bg-white hover:bg-[#E8F5EF] text-[#006B50] border border-[#006B50] text-[14px] font-semibold px-5 py-3.5 rounded-[8px] transition-colors w-full sm:w-auto"
               >
-                <span>Contact Sales Team</span>
+                <span>Contact Us</span>
               </a>
             </div>
           </div>

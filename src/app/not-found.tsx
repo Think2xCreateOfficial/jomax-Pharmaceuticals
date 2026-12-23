@@ -14,7 +14,7 @@ export default function NotFound() {
         </h1>
         <p className="mt-2 text-[14.5px] leading-relaxed text-[#44545C]">
           The requested page could not be located. Return to our corporate
-          product portfolio or reach out to our sales team.
+          product portfolio or reach out to our team.
         </p>
         <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
           <Link

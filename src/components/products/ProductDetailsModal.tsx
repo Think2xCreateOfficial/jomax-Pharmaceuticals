@@ -223,7 +223,7 @@ export function ProductDetailsModal() {
                   onClick={() => enquireAboutProduct(activeProduct)}
                   className="inline-flex items-center gap-2 bg-[#006B50] hover:bg-[#004B3B] text-white text-[13.5px] font-semibold px-5 py-2.5 rounded-[8px] transition-colors cursor-pointer"
                 >
-                  <span>Request Professional Information</span>
+                  <span>Request Information</span>
                   <ArrowRight className="w-4 h-4" aria-hidden="true" />
                 </button>
 

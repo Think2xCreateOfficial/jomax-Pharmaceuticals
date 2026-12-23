@@ -34,7 +34,7 @@ export function buildDetailedEnquiryMessage(
 
   const lines = [
     `Hello ${siteConfig.displayName},`,
-    'I would like to connect with your sales team regarding a professional business enquiry.',
+    'I would like to connect with your team regarding a professional business enquiry.',
     `Name: ${fullName}`,
     `Organization: ${organizationName}`,
     `Phone: ${phone}`,

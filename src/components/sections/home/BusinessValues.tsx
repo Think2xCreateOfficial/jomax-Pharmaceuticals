@@ -13,7 +13,7 @@ const VALUE_ITEMS = [
   },
   {
     title: 'Professional Communication',
-    description: 'Connect directly with our sales contact.',
+    description: 'Connect directly with our contact.',
     icon: PhoneCall,
   },
   {

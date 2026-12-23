@@ -21,7 +21,7 @@ export const FAQ_ITEMS: FAQItem[] = [
     id: 'faq-3',
     question: 'How can pharmacies contact JOMAK Pharmaceuticals?',
     answer:
-      'Pharmacy and healthcare business representatives can contact our sales team through the contact details or professional enquiry form.',
+      'Pharmacy and healthcare business representatives can contact our team through the contact details or professional enquiry form.',
   },
   {
     id: 'faq-4',

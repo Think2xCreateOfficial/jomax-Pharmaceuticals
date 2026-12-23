@@ -21,7 +21,7 @@ export function PreFooterCTASection() {
               id="prefooter-cta-heading"
               className="text-[24px] sm:text-[28px] lg:text-[32px] font-bold leading-tight text-white"
             >
-              Ready to Connect With Our Sales Team?
+              Ready to Connect With Our Team?
             </h2>
             <p className="text-[14.5px] sm:text-[15px] leading-relaxed text-[#E8F5EF]/90">
               Reach out to {siteConfig.contact.person} ({siteConfig.contact.designation})
@@ -37,7 +37,7 @@ export function PreFooterCTASection() {
               className="inline-flex items-center justify-center gap-2 bg-[#009F95] hover:bg-[#006B50] text-white text-[14px] font-semibold px-5 py-3 rounded-[8px] transition-colors whitespace-nowrap"
             >
               <MessageSquare className="w-4 h-4" aria-hidden="true" />
-              <span>WhatsApp Sales Team</span>
+              <span>WhatsApp</span>
             </a>
 
             <a

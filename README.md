@@ -24,7 +24,7 @@ Corporate landing page and product portfolio catalogue for **JOMAK Pharmaceutica
 │   │   ├── categories/     # Therapeutic category visuals (WebP)
 │   │   ├── about/          # Pharmaceutical operations visual (WebP)
 │   │   ├── solutions/      # B2B audience visuals (WebP)
-│   │   └── banners/        # Sales enquiry banner visual (WebP)
+│   │   └── banners/        # enquiry banner visual (WebP)
 │   ├── icons/              # Favicon PNG assets
 │   └── og-image.webp       # Open Graph preview image (1200x630)
 ├── src/

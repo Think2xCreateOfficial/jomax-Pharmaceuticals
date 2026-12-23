@@ -23,14 +23,14 @@ export function ContactSection() {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-8 items-start">
-          {/* Left Column: Verified Business Information & Sales Contact */}
+          {/* Left Column: Verified Business Information & Contact */}
           <div
             id="contact-info"
             className="lg:col-span-5 bg-[#F0F7FA] border border-[#DFE9E5] rounded-[12px] p-6 space-y-5"
           >
             <div>
               <p className="text-[11.5px] font-bold uppercase tracking-wider text-[#006B50]">
-                Sales Contact
+                Contact
               </p>
               <h3 className="mt-1 text-[20px] font-bold text-[#101C38]">
                 {siteConfig.companyName}
@@ -114,7 +114,7 @@ export function ContactSection() {
                 className="w-full inline-flex items-center justify-center gap-2 bg-[#101C38] hover:bg-[#006B50] text-white text-[13.5px] font-semibold px-4 py-3 rounded-[8px] transition-colors"
               >
                 <Phone className="w-4 h-4" aria-hidden="true" />
-                <span>Call Sales Team</span>
+                <span>Call Team</span>
               </a>
             </div>
           </div>
